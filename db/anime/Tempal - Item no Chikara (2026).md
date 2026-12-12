@@ -38,8 +38,13 @@ streamingServices:
 airing: true
 airedFrom: 10/01/2026
 airedTo: 12/12/2026
-watched: false
+status:
+  - 📺 Watching
 lastWatched: ""
-personalRating: 0
-tags: mediaDB/tv/series
+personalRating:
+  - 4️⃣ Great
+tags:
+  - anime
+dateStarted: 2026-12-12
+dateFinished:
 ---
