@@ -40,4 +40,5 @@ tags: mediaDB/tv/series
 dateStarted:
 dateFinished:
 status:
+  - Plan to Watch
 ---
