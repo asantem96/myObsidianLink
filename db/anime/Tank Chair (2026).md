@@ -36,7 +36,8 @@ airedTo: 12/19/2026
 watched: false
 lastWatched: ""
 personalRating:
-tags: mediaDB/tv/series
+tags:
+  - mediaDB/anime/series
 dateStarted:
 dateFinished:
 status:
