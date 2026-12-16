@@ -38,10 +38,11 @@ airedTo: 12/21/2024
 watched: false
 lastWatched: ""
 your score:
+  - 3️⃣ Good
 tags: mediaDB/tv/series
 dateFinished: 2025-12-18
 dateStarted: 2025-12-18
 status:
   - ✅ Watched
-eps. seen:
+eps. seen: 12
 ---
