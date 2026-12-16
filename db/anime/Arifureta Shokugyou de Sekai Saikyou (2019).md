@@ -37,7 +37,7 @@ status:
 dateStarted:
 dateFinished:
 lastWatched: ""
-personalRating:
+your score:
   - 4️⃣ Great
 tags: mediaDB/tv/series
 ---
