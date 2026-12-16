@@ -42,6 +42,6 @@ eps. seen: 14
 status:
   - ✅ Watched
 dateStarted: 2026-12-15
-dateFinished:
+dateFinished: 2026-12-15
 episodes: 14
 ---
