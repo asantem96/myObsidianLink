@@ -35,11 +35,12 @@ airedTo: 2021-12-20
 status:
   - ✅ Watched
 lastWatched: ""
-personalRating:
+your score:
   - 4️⃣ Great
 tags:
   - mediaDB/tv/series
   - anime
 dateStarted:
 dateFinished:
+eps. seen: 12
 ---
