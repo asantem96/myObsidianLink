@@ -30,11 +30,11 @@ chapters: 0
 volumes: 0
 onlineRating: 7.09
 released: true
-status: Publishing
+pub. status: Publishing
 publishers: []
 publishedFrom: 02/10/2022
 publishedTo: ""
-read status:
+status:
   - 📖 Reading
 lastRead: ""
 your score:

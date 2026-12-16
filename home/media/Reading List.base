@@ -6,7 +6,7 @@ views:
         - file.inFolder("main/db/books")
     order:
       - title
-      - read status
+      - status
       - chap. read
       - vol. read
       - your score
