@@ -38,5 +38,6 @@ read: false
 lastRead: ""
 personalRating: 0
 tags: mediaDB/manga
-eps seen:
+chap. read:
+vol. read:
 ---
