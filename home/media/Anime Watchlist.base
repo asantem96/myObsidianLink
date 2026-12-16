@@ -7,9 +7,9 @@ views:
     order:
       - englishTitle
       - status
-      - personalRating
       - eps. seen
       - episodes
+      - your score
     sort:
       - property: status
         direction: DESC
