@@ -54,8 +54,9 @@ airedFrom: 10/05/2012
 airedTo: 04/05/2013
 watched: false
 lastWatched: ""
-your score: 0
-tags: mediaDB/tv/series
+your score:
+tags:
+  - mediaDB/anime/series
 eps. seen:
 status:
 ---

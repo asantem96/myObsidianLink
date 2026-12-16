@@ -35,6 +35,9 @@ airedFrom: 01/09/2015
 airedTo: 06/19/2015
 watched: false
 lastWatched: ""
-personalRating: 0
-tags: mediaDB/tv/series
+your score:
+tags:
+  - mediaDB/anime/series
+eps. seen:
+status:
 ---

@@ -37,6 +37,8 @@ airedFrom: 04/04/2014
 airedTo: 09/12/2014
 watched: false
 lastWatched: ""
-personalRating: 0
+your score:
 tags: mediaDB/tv/series
+eps. seen:
+status:
 ---
