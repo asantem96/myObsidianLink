@@ -35,12 +35,14 @@ streamingServices:
   - Netflix
 premiere: 11/30/2021
 watched: false
-lastWatched: ""
-personalRating: 0
+lastWatched: 2026-12-14
+your score:
+  - 3️⃣ Good
 tags: mediaDB/tv/movie
-eps. seen:
+eps. seen: 12
 status:
-dateStarted:
-dateFinished:
-episodes:
+  - ✅ Watched
+dateStarted: 2026-12-14
+dateFinished: 2026-12-14
+episodes: 12
 ---
