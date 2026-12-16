@@ -35,7 +35,7 @@ airing: false
 airedFrom: 2026-01-10
 airedTo: 2026-03-28
 lastWatched: 2026-03-28
-personalRating:
+your score:
   - 4️⃣ Great
 tags:
   - anime

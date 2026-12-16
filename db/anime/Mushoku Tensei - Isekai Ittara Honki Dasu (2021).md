@@ -40,10 +40,11 @@ airedTo: 2021-03-21
 status:
   - ✅ Watched
 lastWatched: ""
-personalRating:
+your score:
   - 4️⃣ Great
 tags:
   - anime
 dateStarted:
 dateFinished:
+eps. seen: 11
 ---

@@ -36,7 +36,7 @@ airing: false
 airedFrom: 2026-01-08
 airedTo: 2026-03-26
 lastWatched: ""
-personalRating:
+your score:
   - 4️⃣ Great
 tags:
   - anime
@@ -44,4 +44,5 @@ dateStarted: 2026-01-08
 dateFinished: 2026-03-27
 status:
   - ✅ Watched
+eps. seen: 12
 ---

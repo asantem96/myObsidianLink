@@ -35,7 +35,7 @@ airing: false
 airedFrom: 2026-01-11
 airedTo: 2026-03-29
 lastWatched: 2026-03-29
-personalRating:
+your score:
   - 5️⃣ Peak
 tags:
   - anime

@@ -34,7 +34,7 @@ airing: false
 airedFrom: 2023-04-01
 airedTo: 2023-07-01
 lastWatched: 2023-07-01
-personalRating:
+your score:
   - 5️⃣ Peak
 tags:
   - anime
@@ -42,4 +42,5 @@ dateStarted: 2023-04-29
 dateFinished: 2023-07-01
 status:
   - ✅ Watched
+eps. seen: 13
 ---
