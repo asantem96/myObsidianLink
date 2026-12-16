@@ -37,9 +37,11 @@ airedFrom: 09/28/2024
 airedTo: 12/21/2024
 watched: false
 lastWatched: ""
-personalRating: 0
+your score:
 tags: mediaDB/tv/series
-dateFinished:
-dateStarted:
+dateFinished: 2025-12-18
+dateStarted: 2025-12-18
 status:
+  - ✅ Watched
+eps. seen:
 ---
