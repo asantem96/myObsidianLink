@@ -5,12 +5,8 @@ views:
       and:
         - file.inFolder("main/db/anime")
     order:
-      - title
+      - englishTitle
       - status
-      - onlineRating
-      - dateStarted
-      - dateFinished
-      - personalRating
     sort:
       - property: status
         direction: DESC
