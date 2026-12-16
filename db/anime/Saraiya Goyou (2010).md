@@ -31,13 +31,11 @@ airedTo: 07/01/2010
 status:
   - ✅ Watched
 lastWatched: ""
-personalRating:
-  - 4️⃣ Great
 tags:
   - anime
 dateStarted: 2025-03-20
 dateFinished: 2025-03-26
-eps. seen:
+eps. seen: 12
 your score:
   - 4️⃣ Great
 ---

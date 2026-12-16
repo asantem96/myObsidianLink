@@ -43,7 +43,7 @@ airing: false
 airedFrom: 09/28/2023
 airedTo: 03/21/2024
 lastWatched: ""
-personalRating:
+your score:
   - 4️⃣ Great
 tags:
   - anime
@@ -51,4 +51,5 @@ dateStarted:
 dateFinished:
 status:
   - ✅ Watched
+eps. seen: 28
 ---
