@@ -47,4 +47,5 @@ tags:
   - anime
 dateStarted: 2026-12-12
 dateFinished:
+eps seen: 11
 ---
