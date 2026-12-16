@@ -38,8 +38,9 @@ status:
 dateStarted: 2026-04-29
 dateFinished: 2026-06-28
 lastWatched: 2026-06-28
-personalRating:
+your score:
   - 5️⃣ Peak
 tags:
   - anime
+eps. seen: 12
 ---

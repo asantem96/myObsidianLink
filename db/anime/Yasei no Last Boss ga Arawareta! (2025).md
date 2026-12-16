@@ -37,8 +37,9 @@ status:
 dateStarted: 2025-10-08
 dateFinished: 2025-12-14
 lastWatched: ""
-personalRating:
+your score:
   - 3️⃣ Good
 tags:
   - anime
+eps. seen: 12
 ---
