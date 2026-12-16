@@ -8,6 +8,8 @@ views:
       - englishTitle
       - status
       - personalRating
+      - eps. seen
+      - episodes
     sort:
       - property: status
         direction: DESC
