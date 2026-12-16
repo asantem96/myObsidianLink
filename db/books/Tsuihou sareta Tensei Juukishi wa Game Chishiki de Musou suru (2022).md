@@ -38,6 +38,6 @@ read: false
 lastRead: ""
 personalRating: 0
 tags: mediaDB/manga
-chap. read:
-vol. read:
+chap. read: "174"
+vol. read: "18"
 ---
