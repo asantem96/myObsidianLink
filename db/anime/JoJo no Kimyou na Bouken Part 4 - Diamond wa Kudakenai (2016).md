@@ -38,6 +38,7 @@ airedTo: 12/23/2016
 watched: false
 lastWatched: ""
 your score:
+  - 3️⃣ Good
 tags: mediaDB/tv/series
 eps. seen: 39
 status:
