@@ -37,4 +37,7 @@ tags:
   - anime
 dateStarted: 2025-03-20
 dateFinished: 2025-03-26
+eps. seen:
+your score:
+  - 4️⃣ Great
 ---
