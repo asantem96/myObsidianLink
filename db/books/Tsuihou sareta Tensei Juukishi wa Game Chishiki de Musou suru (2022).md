@@ -34,9 +34,10 @@ status: Publishing
 publishers: []
 publishedFrom: 02/10/2022
 publishedTo: ""
-read: false
+read status: false
 lastRead: ""
-personalRating: 0
+personalRating:
+  - 4️⃣ Great
 tags: mediaDB/manga
 chap. read: "174"
 vol. read: "18"
