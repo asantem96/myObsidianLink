@@ -31,7 +31,7 @@ released: true
 streamingServices: []
 airing: true
 airedFrom: 2026-06-26
-airedTo: unknown
+airedTo: 08/17/2026
 status:
   - 📺 Watching
 lastWatched: ""
