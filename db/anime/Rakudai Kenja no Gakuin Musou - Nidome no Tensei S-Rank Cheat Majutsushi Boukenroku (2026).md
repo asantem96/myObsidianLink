@@ -22,7 +22,7 @@ genres:
 writer: []
 studio:
   - EMT Squared
-episodes:
+episodes: 12
 duration: 23 min
 onlineRating: 6.76
 actors: []
@@ -31,13 +31,15 @@ released: true
 streamingServices: []
 airing: true
 airedFrom: 2026-06-26
-airedTo: 08/17/2026
+airedTo: 2026-09-17
 status:
-  - 📺 Watching
+  - ✅ Watched
 lastWatched: ""
-personalRating:
+your score:
+  - 3️⃣ Good
 tags:
   - anime
 dateStarted: 2026-07-02
-dateFinished:
+dateFinished: 2026-09-17
+eps. seen: 12
 ---
