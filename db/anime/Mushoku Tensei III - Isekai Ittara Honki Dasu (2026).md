@@ -16,7 +16,7 @@ genres:
 writer: []
 studio:
   - Studio Bind
-episodes:
+episodes: 14
 duration: Unknown
 onlineRating: 9.03
 actors: []
@@ -29,13 +29,15 @@ streamingServices:
   - Muse Asia
 airing: true
 airedFrom: 2026-07-05
-airedTo: unknown
+airedTo: 2026-09-28
 status:
-  - 📺 Watching
+  - ✅ Watched
 lastWatched: 2026-07-05
-personalRating:
+your score:
+  - 4️⃣ Great
 tags:
   - anime
 dateStarted: 2026-07-05
-dateFinished:
+dateFinished: 2026-09-28
+eps. seen: 14
 ---
