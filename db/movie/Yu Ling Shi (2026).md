@@ -1,6 +1,6 @@
 ---
-type: movie
-subType: ""
+type: series
+subType: anime
 title: Yu Ling Shi
 englishTitle: B.King
 year: "2026"
@@ -36,6 +36,11 @@ streamingServices:
 premiere: 02/25/2026
 watched: false
 lastWatched: ""
-personalRating: 0
+your score: 0
 tags: mediaDB/tv/movie
+status:
+  - 📺 Watching
+eps. seen: 16
+dateStarted: 2026-03-01
+dateFinished:
 ---
