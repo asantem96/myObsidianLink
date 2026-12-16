@@ -44,6 +44,11 @@ airedFrom: 07/03/2020
 airedTo: 12/11/2020
 watched: false
 lastWatched: ""
-personalRating: 0
-tags: mediaDB/tv/series
+your score:
+  - 3️⃣ Good
+tags:
+  - mediaDB/anime/series
+eps. seen: 24
+status:
+  - ✅ Watched
 ---

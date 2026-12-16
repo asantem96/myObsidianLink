@@ -40,6 +40,9 @@ airedFrom: 04/04/2025
 airedTo: 06/20/2025
 watched: false
 lastWatched: ""
-personalRating: 0
+your score:
 tags: mediaDB/tv/series
+eps. seen:
+status:
+  - ✅ Watched
 ---
