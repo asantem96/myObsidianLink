@@ -15,7 +15,7 @@ genres:
 writer: []
 studio:
   - Yokohama Animation Lab
-episodes:
+episodes: 13
 duration: Unknown
 onlineRating: 0
 actors: []
@@ -24,13 +24,14 @@ released: true
 streamingServices: []
 airing: false
 airedFrom: 2026-07-03
-airedTo: unknown
+airedTo: 2026-09-26
 lastWatched: ""
 personalRating:
 tags:
   - anime
 dateStarted: 2026-07-03
-dateFinished:
+dateFinished: 2026-09-26
 status:
   - 📺 Watching
+eps. seen: 13
 ---
