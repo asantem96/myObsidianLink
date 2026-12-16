@@ -40,5 +40,5 @@ lastWatched: ""
 your score:
   - 4️⃣ Great
 tags: mediaDB/tv/series
-eps. seen:
+eps. seen: 13
 ---
