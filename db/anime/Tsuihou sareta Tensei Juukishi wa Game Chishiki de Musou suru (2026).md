@@ -20,7 +20,7 @@ genres:
 writer: []
 studio:
   - GoHands
-episodes:
+episodes: 26
 duration: Unknown
 onlineRating: 0
 actors: []
@@ -29,13 +29,15 @@ released: true
 streamingServices: []
 airing: false
 airedFrom: 2026-07-02
-airedTo: unknown
+airedTo: 2026-12-25
 status:
   - 📺 Watching
 lastWatched: ""
-personalRating:
+your score:
+  - 2️⃣ Fair
 tags:
   - anime
 dateStarted: 2026-07-02
 dateFinished:
+eps. seen: 14
 ---
