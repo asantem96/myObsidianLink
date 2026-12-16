@@ -35,8 +35,9 @@ status:
 dateStarted: 2026-05-15
 dateFinished: 2026-06-22
 lastWatched: ""
-personalRating:
+your score:
   - 4️⃣ Great
 tags:
   - anime
+eps. seen: 13
 ---
