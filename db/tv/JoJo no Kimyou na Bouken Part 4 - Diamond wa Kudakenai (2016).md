@@ -37,6 +37,9 @@ airedFrom: 04/01/2016
 airedTo: 12/23/2016
 watched: false
 lastWatched: ""
-personalRating: 0
+your score:
 tags: mediaDB/tv/series
+eps. seen: 39
+status:
+  - ✅ Watched
 ---

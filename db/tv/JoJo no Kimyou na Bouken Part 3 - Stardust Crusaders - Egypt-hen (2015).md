@@ -36,8 +36,10 @@ airedTo: 06/19/2015
 watched: false
 lastWatched: ""
 your score:
+  - 3️⃣ Good
 tags:
   - mediaDB/anime/series
-eps. seen:
+eps. seen: 24
 status:
+  - ✅ Watched
 ---

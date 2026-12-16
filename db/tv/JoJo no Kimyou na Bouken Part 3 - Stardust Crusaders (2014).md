@@ -38,7 +38,9 @@ airedTo: 09/12/2014
 watched: false
 lastWatched: ""
 your score:
+  - 3️⃣ Good
 tags: mediaDB/tv/series
-eps. seen:
+eps. seen: 24
 status:
+  - ✅ Watched
 ---

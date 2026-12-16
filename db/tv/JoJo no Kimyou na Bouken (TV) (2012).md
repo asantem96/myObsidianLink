@@ -55,8 +55,10 @@ airedTo: 04/05/2013
 watched: false
 lastWatched: ""
 your score:
+  - 3️⃣ Good
 tags:
   - mediaDB/anime/series
-eps. seen:
+eps. seen: 26
 status:
+  - ✅ Watched
 ---
