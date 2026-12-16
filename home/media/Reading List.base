@@ -7,6 +7,9 @@ views:
     order:
       - title
       - read status
+      - chap. read
+      - vol. read
+      - personalRating
     sort:
       - property: status
         direction: DESC
