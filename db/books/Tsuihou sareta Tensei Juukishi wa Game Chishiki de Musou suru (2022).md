@@ -37,7 +37,7 @@ publishedTo: ""
 read status:
   - 📖 Reading
 lastRead: ""
-personalRating:
+your score:
   - 4️⃣ Great
 tags: mediaDB/manga
 chap. read: 174

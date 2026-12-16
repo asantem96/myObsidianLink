@@ -9,7 +9,7 @@ views:
       - read status
       - chap. read
       - vol. read
-      - personalRating
+      - your score
     sort:
       - property: status
         direction: DESC
