@@ -34,12 +34,14 @@ ageRating: R - 17+ (violence & profanity)
 streamingServices: []
 premiere: 08/31/2022
 watched: false
-lastWatched: ""
-personalRating: 0
+lastWatched: 2026-12-15
+your score:
+  - 3️⃣ Good
 tags: mediaDB/tv/movie
-eps. seen:
+eps. seen: 12
 status:
-dateStarted:
-dateFinished:
+  - ✅ Watched
+dateStarted: 2026-12-15
+dateFinished: 2026-12-15
 episodes: 12
 ---

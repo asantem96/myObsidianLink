@@ -35,11 +35,13 @@ streamingServices: []
 premiere: 11/30/2022
 watched: false
 lastWatched: ""
-personalRating: 0
+your score:
+  - 4️⃣ Great
 tags: mediaDB/tv/movie
-eps. seen:
+eps. seen: 14
 status:
-dateStarted:
+  - ✅ Watched
+dateStarted: 2026-12-15
 dateFinished:
 episodes: 14
 ---
