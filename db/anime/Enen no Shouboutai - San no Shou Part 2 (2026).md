@@ -44,6 +44,7 @@ airedTo: 04/03/2026
 watched: false
 lastWatched: ""
 your score:
+  - 4️⃣ Great
 tags: mediaDB/tv/series
 status:
   - ✅ Watched

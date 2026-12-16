@@ -41,6 +41,7 @@ airedTo: 06/20/2025
 watched: false
 lastWatched: ""
 your score:
+  - 2️⃣ Fair
 tags: mediaDB/tv/series
 eps. seen: 12
 status:
