@@ -34,7 +34,8 @@ status: Publishing
 publishers: []
 publishedFrom: 02/10/2022
 publishedTo: ""
-read status: false
+read status:
+  - 📖 Reading
 lastRead: ""
 personalRating:
   - 4️⃣ Great
