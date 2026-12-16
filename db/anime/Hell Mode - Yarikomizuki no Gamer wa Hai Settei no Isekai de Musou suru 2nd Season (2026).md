@@ -17,7 +17,7 @@ studio:
   - Yokohama Animation Lab
 episodes: 13
 duration: Unknown
-onlineRating: 0
+onlineRating: 7.15
 actors: []
 image: https://cdn.myanimelist.net/images/anime/1534/156314.jpg
 released: true
@@ -26,12 +26,13 @@ airing: false
 airedFrom: 2026-07-03
 airedTo: 2026-09-26
 lastWatched: ""
-personalRating:
+your score:
+  - 4️⃣ Great
 tags:
   - anime
 dateStarted: 2026-07-03
 dateFinished: 2026-09-26
 status:
-  - 📺 Watching
+  - ✅ Watched
 eps. seen: 13
 ---
