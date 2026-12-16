@@ -38,6 +38,6 @@ tags:
 dateStarted: 2026-07-03
 dateFinished:
 status:
-  - 📺 Watching
+  - ✅ Watched
 eps. seen: 12
 ---

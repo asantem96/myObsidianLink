@@ -49,5 +49,6 @@ status:
 dateStarted: 2026-12-14
 dateFinished:
 eps. seen: 10
-your score: 0
+your score:
+  - 3️⃣ Good
 ---
