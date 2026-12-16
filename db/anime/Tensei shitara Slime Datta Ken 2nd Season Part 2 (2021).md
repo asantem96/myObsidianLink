@@ -40,7 +40,7 @@ airedTo: 2021-09-20
 status:
   - ✅ Watched
 lastWatched: ""
-personalRating:
+your score:
   - 4️⃣ Great
 tags:
   - anime

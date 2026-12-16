@@ -40,10 +40,11 @@ airedTo: 2024-09-26
 status:
   - ✅ Watched
 lastWatched: ""
-personalRating:
+your score:
   - 4️⃣ Great
 tags:
   - anime
 dateStarted: 2024-09-28
 dateFinished: 2024-09-30
+eps. seen: 24
 ---

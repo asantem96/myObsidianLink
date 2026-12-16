@@ -18,7 +18,7 @@ genres:
 writer: []
 studio:
   - 8bit
-episodes:
+episodes: 24
 duration: 24 min
 onlineRating: 8.11
 actors: []
@@ -40,5 +40,5 @@ your score:
   - 4️⃣ Great
 tags:
   - anime
-eps. seen:
+eps. seen: 24
 ---
