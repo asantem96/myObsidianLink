@@ -20,22 +20,24 @@ genres:
 writer: []
 studio:
   - Gekkou
-episodes:
+episodes: 12
 duration: Unknown
-onlineRating: 0
+onlineRating: 6.18
 actors: []
 image: https://cdn.myanimelist.net/images/anime/1371/154308.jpg
 released: true
 streamingServices: []
 airing: true
 airedFrom: 2026-07-03
-airedTo: unknown
+airedTo: 2026-09-21
 lastWatched: ""
-personalRating:
+your score:
+  - 2️⃣ Fair
 tags:
   - anime
 dateStarted: 2026-07-03
 dateFinished:
 status:
   - 📺 Watching
+eps. seen: 12
 ---
