@@ -42,4 +42,5 @@ eps. seen:
 status:
 dateStarted:
 dateFinished:
+episodes:
 ---

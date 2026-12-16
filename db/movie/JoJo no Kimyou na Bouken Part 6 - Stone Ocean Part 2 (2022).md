@@ -39,4 +39,7 @@ personalRating: 0
 tags: mediaDB/tv/movie
 eps. seen:
 status:
+dateStarted:
+dateFinished:
+episodes:
 ---
