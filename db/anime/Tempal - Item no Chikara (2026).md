@@ -41,11 +41,11 @@ airedTo: 12/12/2026
 status:
   - 📺 Watching
 lastWatched: ""
-personalRating:
+your score:
   - 4️⃣ Great
 tags:
   - anime
 dateStarted: 2026-12-12
 dateFinished:
-eps seen: 11
+eps. seen: 11
 ---
