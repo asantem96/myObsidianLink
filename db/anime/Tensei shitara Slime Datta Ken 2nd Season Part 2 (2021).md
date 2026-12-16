@@ -46,4 +46,5 @@ tags:
   - anime
 dateStarted:
 dateFinished:
+eps. seen: 12
 ---

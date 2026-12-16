@@ -39,7 +39,8 @@ status:
 dateStarted:
 dateFinished:
 lastWatched: ""
-personalRating:
+your score:
   - 5️⃣ Peak
 tags: mediaDB/tv/series
+eps. seen: 24
 ---

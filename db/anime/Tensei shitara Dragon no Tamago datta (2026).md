@@ -36,10 +36,11 @@ airedTo: 2026-07-28
 status:
   - ✅ Watched
 lastWatched: 2026-03-28
-personalRating:
+your score:
   - 3️⃣ Good
 tags:
   - anime
 dateStarted: 2026-01-10
 dateFinished: 2026-03-28
+eps. seen: 12
 ---
