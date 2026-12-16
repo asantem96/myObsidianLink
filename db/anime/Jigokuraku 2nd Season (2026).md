@@ -43,4 +43,5 @@ dateStarted: 2026-01-08
 dateFinished: 2026-03-29
 status:
   - ✅ Watched
+eps. seen: 12
 ---

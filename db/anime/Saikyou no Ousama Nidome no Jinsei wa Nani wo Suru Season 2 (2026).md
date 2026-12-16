@@ -38,4 +38,5 @@ personalRating:
   - 3️⃣ Good
 tags:
   - anime
+eps. seen: 12
 ---
