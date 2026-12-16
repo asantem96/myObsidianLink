@@ -47,5 +47,5 @@ your score:
 tags: mediaDB/tv/series
 status:
   - ✅ Watched
-eps. seen:
+eps. seen: 13
 ---

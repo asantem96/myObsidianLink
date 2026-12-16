@@ -53,6 +53,7 @@ watched: false
 lastWatched: ""
 your score:
 tags: mediaDB/tv/series
-eps. seen:
+eps. seen: 24
 status:
+  - ✅ Watched
 ---
