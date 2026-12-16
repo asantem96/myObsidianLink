@@ -40,6 +40,6 @@ lastRead: ""
 personalRating:
   - 4️⃣ Great
 tags: mediaDB/manga
-chap. read: "174"
-vol. read: "18"
+chap. read: 174
+vol. read: 18
 ---

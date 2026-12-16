@@ -6,11 +6,7 @@ views:
         - file.inFolder("main/db/books")
     order:
       - title
-      - status
-      - onlineRating
-      - dateStarted
-      - dateFinished
-      - personalRating
+      - read status
     sort:
       - property: status
         direction: DESC
