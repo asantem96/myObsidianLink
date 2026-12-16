@@ -43,11 +43,11 @@ airedFrom: 10/10/2026
 airedTo: 12/26/2026
 watched: false
 lastWatched: ""
-your score: 0
 tags: mediaDB/tv/series
-dateStarted: 2026-12-14
-dateFinished:
 status:
   - 📺 Watching
-eps. seen: 11
+dateStarted: 2026-12-14
+dateFinished:
+eps. seen: 10
+your score: 0
 ---
