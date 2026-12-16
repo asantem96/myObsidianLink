@@ -43,4 +43,5 @@ status:
 eps. seen: 16
 dateStarted: 2026-03-01
 dateFinished:
+episodes: 18
 ---
