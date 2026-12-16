@@ -19,22 +19,24 @@ genres:
 writer: []
 studio:
   - 100studio
-episodes:
+episodes: 12
 duration: Unknown
-onlineRating: 0
+onlineRating: 5.66
 actors: []
 image: https://cdn.myanimelist.net/images/anime/1965/158363.jpg
 released: true
 streamingServices: []
 airing: true
 airedFrom: 2026-07-04
-airedTo: unknown
+airedTo: 2026-09-19
 lastWatched: ""
-personalRating:
+your score:
+  - 3️⃣ Good
 tags:
   - anime
 dateStarted: 2026-07-05
 dateFinished:
 status:
-  - 📺 Watching
+  - ✅ Watched
+eps. seen: 12
 ---
