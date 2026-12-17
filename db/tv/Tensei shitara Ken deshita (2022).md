@@ -56,10 +56,12 @@ airedFrom: 10/04/2022
 airedTo: 12/20/2022
 watched: false
 lastWatched: ""
-your score: 0
+your score:
+  - 3️⃣ Good
 tags: mediaDB/tv/series
-dateStarted: 2026-12-17
-dateFinished: 2026-12-17
+dateStarted:
+dateFinished:
 status:
   - ✅ Watched
+eps. seen:
 ---
