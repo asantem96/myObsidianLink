@@ -47,6 +47,12 @@ airedFrom: 10/07/2023
 airedTo: 12/23/2023
 watched: false
 lastWatched: ""
-personalRating: 0
+your score:
+  - 4️⃣ Great
 tags: mediaDB/tv/series
+dateStarted:
+dateFinished:
+status:
+  - ✅ Watched
+eps. seen: 12
 ---
