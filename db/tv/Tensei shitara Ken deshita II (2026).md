@@ -38,8 +38,13 @@ airing: false
 airedFrom: 10/07/2026
 airedTo: 12/16/2026
 watched: false
-lastWatched: ""
-personalRating: 0
-tags: mediaDB/tv/series
-dateStarted:
+lastWatched: 2026-12-17
+your score:
+  - 3️⃣ Good
+tags:
+  - mediaDB/anime/series
+dateStarted: 2026-12-17
+dateFinished: 2026-12-17
+status:
+  - ✅ Watched
 ---
