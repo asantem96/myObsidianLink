@@ -63,5 +63,5 @@ dateStarted:
 dateFinished:
 status:
   - ✅ Watched
-eps. seen:
+eps. seen: 12
 ---
