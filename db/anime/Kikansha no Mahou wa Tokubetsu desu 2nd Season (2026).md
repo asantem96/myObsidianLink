@@ -43,5 +43,5 @@ dateStarted:
 dateFinished:
 status:
   - 🗓️ Plan to Watch
-eps. seen:
+eps. seen: 9
 ---
