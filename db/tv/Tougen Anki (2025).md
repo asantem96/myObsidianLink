@@ -55,8 +55,9 @@ airedFrom: 07/10/2025
 airedTo: 12/25/2025
 watched: false
 lastWatched: ""
-personalRating: 0
-tags: mediaDB/tv/series
+your score:
+tags:
+  - mediaDB/anime/series
 dateStarted:
 dateFinished:
 status:
