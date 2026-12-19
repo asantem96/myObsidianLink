@@ -38,10 +38,11 @@ watched: false
 lastWatched: ""
 your score:
   - ⏳ Pending
-tags: mediaDB/tv/series
-dateStarted:
+tags:
+  - mediaDB/anime/series
+dateStarted: 2026-12-17
 dateFinished:
 status:
-  - 🗓️ Plan to Watch
+  - 📺 Watching
 eps. seen: 9
 ---
