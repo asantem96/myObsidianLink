@@ -56,9 +56,12 @@ airedTo: 12/25/2025
 watched: false
 lastWatched: ""
 your score:
+  - 3️⃣ Good
 tags:
   - mediaDB/anime/series
-dateStarted:
-dateFinished:
+dateStarted: 2025-09-12
+dateFinished: 2025-12-26
 status:
+  - ✅ Watched
+eps. seen: 24
 ---
