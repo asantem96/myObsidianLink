@@ -36,8 +36,11 @@ streamingServices:
 premiere: 02/25/2026
 watched: false
 lastWatched: ""
-your score: 0
-tags: mediaDB/tv/movie
+your score:
+  - 3️⃣ Good
+tags:
+  - mediaDB/anime/series
+  - isekai
 status:
   - 📺 Watching
 eps. seen: 16
