@@ -48,5 +48,5 @@ dateStarted: 2026-12-19
 dateFinished:
 status:
   - 📺 Watching
-eps. seen: 2
+eps. seen: 3
 ---
