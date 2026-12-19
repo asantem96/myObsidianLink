@@ -41,11 +41,12 @@ airedTo: 2026-12-17
 watched: false
 lastWatched: ""
 your score:
+  - ⏳ Pending
 tags:
   - mediaDB/anime/series
-dateStarted:
+dateStarted: 2026-12-19
 dateFinished:
 status:
   - 📺 Watching
-eps. seen:
+eps. seen: 2
 ---
