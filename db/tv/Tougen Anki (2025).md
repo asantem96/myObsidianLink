@@ -51,8 +51,8 @@ streamingServices:
   - Mercado Play
   - Anime Generation
 airing: false
-airedFrom: 07/10/2025
-airedTo: 12/25/2025
+airedFrom: 2025-07-11
+airedTo: 2025-12-25
 watched: false
 lastWatched: ""
 your score:

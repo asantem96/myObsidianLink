@@ -46,4 +46,6 @@ tags:
 dateStarted:
 dateFinished:
 status:
+  - 📺 Watching
+eps. seen:
 ---
