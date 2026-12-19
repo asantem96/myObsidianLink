@@ -41,6 +41,7 @@ your score:
 tags:
   - mediaDB/anime/series
   - isekai
+  - donghua
 status:
   - 📺 Watching
 eps. seen: 16
