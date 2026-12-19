@@ -36,8 +36,8 @@ streamingServices:
   - Aniverse
   - Anime Generation
 airing: false
-airedFrom: 10/01/2026
-airedTo: 12/17/2026
+airedFrom: 2026-10-02
+airedTo: 2026-12-17
 watched: false
 lastWatched: ""
 your score:
