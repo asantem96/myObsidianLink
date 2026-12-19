@@ -47,14 +47,16 @@ streamingServices:
   - TOD
 airing: false
 airedFrom: 10/02/2017
-airedTo: 03/29/2021
+airedTo: 2021-03-29
 watched: false
 lastWatched: ""
-personalRating: 0
-tags: mediaDB/tv/series
+your score:
+tags:
+  - mediaDB/anime/series
 dateStarted:
 dateFinished:
 status:
-  - Rewatching
-eps. seen:
+  - ✅ Watched
+  - 🔁 Rewatching
+eps. seen: 170
 ---
