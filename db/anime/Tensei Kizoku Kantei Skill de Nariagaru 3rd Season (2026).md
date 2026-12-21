@@ -37,7 +37,6 @@ airedTo: 12/12/2026
 watched: false
 lastWatched: ""
 your score:
-  - ⏳ Pending
   - 3️⃣ Good
 tags:
   - mediaDB/anime/series
