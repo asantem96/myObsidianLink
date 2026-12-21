@@ -38,12 +38,13 @@ watched: false
 lastWatched: ""
 your score:
   - ⏳ Pending
+  - 3️⃣ Good
 tags:
   - mediaDB/anime/series
   - isekai
 dateStarted: 2026-12-20
 dateFinished:
 status:
-  - 📺 Watching
+  - ✅ Watched
 eps. seen: 2
 ---
