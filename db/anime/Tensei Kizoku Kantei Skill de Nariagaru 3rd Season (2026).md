@@ -32,8 +32,8 @@ streamingServices:
   - Mewatch
   - Ani-One Asia
 airing: true
-airedFrom: 09/27/2026
-airedTo: 12/12/2026
+airedFrom: 2026-09-27
+airedTo: 2026-12-20
 watched: false
 lastWatched: 2026-12-21
 your score:
@@ -45,5 +45,5 @@ dateStarted: 2026-12-20
 dateFinished: 2026-12-21
 status:
   - ✅ Watched
-eps. seen: 2
+eps. seen: 12
 ---
