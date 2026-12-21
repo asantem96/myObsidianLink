@@ -42,7 +42,7 @@ tags:
   - mediaDB/anime/series
   - isekai
 dateStarted: 2026-12-20
-dateFinished:
+dateFinished: 2026-12-21
 status:
   - ✅ Watched
 eps. seen: 2
