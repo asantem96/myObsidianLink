@@ -45,7 +45,8 @@ lastWatched: 2026-12-21
 your score:
   - 3️⃣ Good
 tags:
-  - mediaDB/anime/series
+  - anime/series
+  - isekai
 status:
   - ✅ Watched
 eps. seen: 12
