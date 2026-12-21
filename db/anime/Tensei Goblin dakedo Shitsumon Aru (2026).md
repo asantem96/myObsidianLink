@@ -39,7 +39,7 @@ streamingServices:
   - Ani-One Asia
 airing: true
 airedFrom: 10/04/2026
-airedTo: 12/20/2026
+airedTo: 2026-12-20
 watched: false
 lastWatched: 2026-12-21
 your score:
