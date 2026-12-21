@@ -35,7 +35,7 @@ airing: true
 airedFrom: 09/27/2026
 airedTo: 12/12/2026
 watched: false
-lastWatched: ""
+lastWatched: 2026-12-21
 your score:
   - 3️⃣ Good
 tags:

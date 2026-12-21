@@ -41,14 +41,14 @@ airing: true
 airedFrom: 10/04/2026
 airedTo: 12/20/2026
 watched: false
-lastWatched: ""
+lastWatched: 2026-12-21
 your score:
-  - ⏳ Pending
+  - 3️⃣ Good
 tags:
   - mediaDB/anime/series
 status:
-  - 📺 Watching
-eps. seen: 11
+  - ✅ Watched
+eps. seen: 12
 dateStarted: 2026-12-14
-dateFinished:
+dateFinished: 2026-12-21
 ---
