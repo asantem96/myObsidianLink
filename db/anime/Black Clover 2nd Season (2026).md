@@ -32,7 +32,7 @@ airing: true
 airedFrom: 10/02/2026
 airedTo: ""
 watched: false
-lastWatched: ""
+lastWatched: 2026-12-26
 your score:
   - ⏳ Pending
 tags:
@@ -41,5 +41,5 @@ status:
   - 📺 Watching
 dateStarted: 2026-12-24
 dateFinished:
-eps. seen: 0
+eps. seen: 7
 ---
