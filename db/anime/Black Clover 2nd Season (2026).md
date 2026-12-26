@@ -16,7 +16,7 @@ genres:
 writer: []
 studio:
   - Studio Pierrot
-episodes: 0
+episodes: 13
 duration: 23 min
 onlineRating: 8.89
 actors: []
