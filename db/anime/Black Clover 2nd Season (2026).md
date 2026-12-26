@@ -29,8 +29,8 @@ streamingServices:
   - Sony Liv
   - Bahamut Anime Crazy
 airing: true
-airedFrom: 10/02/2026
-airedTo: ""
+airedFrom: 2026-10-03
+airedTo: 2026-12-25
 watched: false
 lastWatched: 2026-12-26
 your score:
