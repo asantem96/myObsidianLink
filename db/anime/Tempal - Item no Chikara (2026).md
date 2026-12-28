@@ -39,7 +39,6 @@ airing: true
 airedFrom: 10/01/2026
 airedTo: 12/12/2026
 status:
-  - 📺 Watching
 lastWatched: ""
 your score:
   - 4️⃣ Great
