@@ -35,16 +35,18 @@ streamingServices:
   - Hulu
   - Watcha
   - Aniplus TV
-airing: true
-airedFrom: 10/01/2026
-airedTo: 12/12/2026
+airing: false
+airedFrom: 2026-09-27
+airedTo: 2026-12-13
 status:
-lastWatched: ""
+  - ✅ Watched
+lastWatched: 2026-12-28
 your score:
   - 4️⃣ Great
 tags:
-  - anime
+  - anime/series
+  - isekai
 dateStarted: 2026-12-12
-dateFinished:
-eps. seen: 11
+dateFinished: 2026-12-28
+eps. seen: 12
 ---
