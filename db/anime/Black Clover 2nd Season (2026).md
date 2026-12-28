@@ -31,15 +31,15 @@ streamingServices:
 airing: true
 airedFrom: 2026-10-03
 airedTo: 2026-12-25
-watched: false
+watched: true
 lastWatched: 2026-12-26
 your score:
   - ⏳ Pending
 tags:
   - anime/series
 status:
-  - 📺 Watching
+  - ✅ Watched
 dateStarted: 2026-12-24
-dateFinished:
-eps. seen: 11
+dateFinished: 2026-12-26
+eps. seen: 13
 ---
