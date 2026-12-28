@@ -51,6 +51,7 @@ airedTo: 2021-03-29
 watched: false
 lastWatched: ""
 your score:
+  - ⏳ Pending
 tags:
   - mediaDB/anime/series
 dateStarted:
