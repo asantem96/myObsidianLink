@@ -43,7 +43,7 @@ airedFrom: 10/03/2026
 airedTo: 12/26/2026
 watched: false
 lastWatched: ""
-personalRating: 0
+your score: 0
 tags: mediaDB/tv/series
 dateStarted:
 dateFinished:

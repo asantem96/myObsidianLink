@@ -48,7 +48,7 @@ airedFrom: 10/06/2026
 airedTo: 12/22/2026
 watched: false
 lastWatched: ""
-personalRating: 0
+your score:
 tags:
   - anime/series
 dateStarted:
