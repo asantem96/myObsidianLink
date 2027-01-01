@@ -32,10 +32,12 @@ airedFrom: 12/30/2026
 airedTo: ""
 watched: false
 lastWatched: ""
-personalRating: 0
+personalRating:
 tags:
+  - anime/series
 dateStarted:
 dateFinished:
 status:
+  - 🗓️ Plan to Watch
 eps. seen:
 ---

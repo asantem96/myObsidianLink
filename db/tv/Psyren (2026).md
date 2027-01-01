@@ -1,5 +1,4 @@
 ---
-
 type: series
 subType: series
 title: Psyren
@@ -41,6 +40,11 @@ airedFrom: 10/04/2026
 airedTo: 12/27/2026
 watched: false
 lastWatched: ""
-personalRating: 0
-tags: mediaDB/tv/series
+personalRating:
+tags:
+dateStarted:
+dateFinished:
+status:
+  - 🗓️ Plan to Watch
+eps. seen:
 ---
