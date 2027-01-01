@@ -1,5 +1,4 @@
 ---
-
 type: series
 subType: series
 title: Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru
@@ -34,5 +33,9 @@ airedTo: ""
 watched: false
 lastWatched: ""
 personalRating: 0
-tags: mediaDB/tv/series
+tags:
+dateStarted:
+dateFinished:
+status:
+eps. seen:
 ---

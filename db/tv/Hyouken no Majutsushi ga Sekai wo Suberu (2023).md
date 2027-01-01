@@ -44,8 +44,10 @@ airedTo: 03/23/2023
 watched: false
 lastWatched: ""
 personalRating:
-tags: mediaDB/tv/series
+tags:
+  - anime/series
 dateStarted:
 dateFinished:
 status:
+eps. seen:
 ---

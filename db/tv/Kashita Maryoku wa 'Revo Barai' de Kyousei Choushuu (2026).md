@@ -1,5 +1,4 @@
 ---
-
 type: series
 subType: series
 title: Kashita Maryoku wa "Revo Barai" de Kyousei Choushuu
@@ -40,6 +39,11 @@ airedFrom: 10/03/2026
 airedTo: 12/19/2026
 watched: false
 lastWatched: ""
-personalRating: 0
-tags: mediaDB/tv/series
+personalRating:
+tags:
+  - anime/series
+dateStarted:
+dateFinished:
+status:
+eps. seen:
 ---

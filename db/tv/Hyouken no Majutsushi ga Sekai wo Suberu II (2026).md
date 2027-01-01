@@ -1,5 +1,4 @@
 ---
-
 type: series
 subType: series
 title: Hyouken no Majutsushi ga Sekai wo Suberu II
@@ -38,6 +37,11 @@ airedFrom: 10/08/2026
 airedTo: 12/24/2026
 watched: false
 lastWatched: ""
-personalRating: 0
-tags: mediaDB/tv/series
+personalRating:
+tags:
+  - anime/series
+dateStarted:
+dateFinished:
+status:
+eps. seen:
 ---
