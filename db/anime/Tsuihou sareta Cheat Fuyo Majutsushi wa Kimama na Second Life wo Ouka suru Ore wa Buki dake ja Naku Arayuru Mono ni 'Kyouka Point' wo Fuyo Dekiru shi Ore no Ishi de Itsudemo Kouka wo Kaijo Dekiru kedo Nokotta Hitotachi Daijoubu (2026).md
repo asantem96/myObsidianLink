@@ -46,14 +46,15 @@ streamingServices:
 airing: false
 airedFrom: 10/06/2026
 airedTo: 12/22/2026
-watched: false
-lastWatched: ""
+watched: true
+lastWatched: 2027-02-01
 your score:
+  - 3️⃣ Good
 tags:
   - anime/series
-dateStarted:
-dateFinished:
+dateStarted: 2027-01-31
+dateFinished: 2027-02-01
 status:
-  - 🗓️ Plan to Watch
-eps. seen:
+  - ✅ Watched
+eps. seen: 12
 ---
