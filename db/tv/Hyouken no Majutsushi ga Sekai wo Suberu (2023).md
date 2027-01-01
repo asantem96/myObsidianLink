@@ -41,7 +41,7 @@ streamingServices:
 airing: false
 airedFrom: 01/05/2023
 airedTo: 03/23/2023
-watched: false
+watched: true
 lastWatched: ""
 personalRating:
 tags:
@@ -49,5 +49,6 @@ tags:
 dateStarted:
 dateFinished:
 status:
-eps. seen:
+  - ✅ Watched
+eps. seen: 12
 ---
