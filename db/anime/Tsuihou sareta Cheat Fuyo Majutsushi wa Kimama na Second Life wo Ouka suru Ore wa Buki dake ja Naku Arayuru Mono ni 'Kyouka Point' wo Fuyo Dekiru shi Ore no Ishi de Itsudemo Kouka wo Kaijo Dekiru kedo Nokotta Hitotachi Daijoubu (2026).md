@@ -54,5 +54,6 @@ tags:
 dateStarted:
 dateFinished:
 status:
+  - 🗓️ Plan to Watch
 eps. seen:
 ---

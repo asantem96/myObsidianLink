@@ -42,6 +42,7 @@ watched: false
 lastWatched: ""
 personalRating:
 tags:
+  - anime/series
 dateStarted:
 dateFinished:
 status:

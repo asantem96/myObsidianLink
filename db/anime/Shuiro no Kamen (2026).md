@@ -1,5 +1,4 @@
 ---
-
 type: series
 subType: series
 title: Shuiro no Kamen
@@ -44,5 +43,10 @@ airedTo: 12/25/2026
 watched: false
 lastWatched: ""
 personalRating: 0
-tags: mediaDB/tv/series
+tags:
+  - anime/series
+status:
+dateStarted:
+dateFinished:
+eps. seen:
 ---
