@@ -43,7 +43,8 @@ airedFrom: 01/05/2023
 airedTo: 03/23/2023
 watched: true
 lastWatched: ""
-personalRating:
+your score:
+  - 3️⃣ Good
 tags:
   - anime/series
 dateStarted:

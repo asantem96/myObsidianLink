@@ -58,6 +58,5 @@ dateStarted:
 dateFinished:
 status:
   - ✅ Watched
-  - 🔁 Rewatching
 eps. seen: 170
 ---
