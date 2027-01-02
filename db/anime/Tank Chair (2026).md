@@ -41,5 +41,5 @@ tags:
 dateStarted:
 dateFinished:
 status:
-  - 🗓️ Plan to Watch
+  - Dropped
 ---
