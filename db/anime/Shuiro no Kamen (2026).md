@@ -46,6 +46,7 @@ personalRating: 0
 tags:
   - anime/series
 status:
+  - 🗓️ Plan to Watch
 dateStarted:
 dateFinished:
 eps. seen:
