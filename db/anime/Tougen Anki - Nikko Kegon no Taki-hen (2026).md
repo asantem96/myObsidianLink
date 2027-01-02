@@ -41,9 +41,9 @@ airedTo: 2026-12-17
 watched: true
 lastWatched: ""
 your score:
-  - 4️⃣ Great
+  - 3️⃣ Good
 tags:
-  - mediaDB/anime/series
+  - anime/series
 dateStarted: 2026-12-19
 dateFinished: 2026-12-19
 status:

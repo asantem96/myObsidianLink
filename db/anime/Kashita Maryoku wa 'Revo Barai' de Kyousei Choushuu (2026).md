@@ -40,7 +40,7 @@ airedTo: 12/19/2026
 watched: true
 lastWatched: 2027-01-01
 your score:
-  - 3️⃣ Good
+  - 2️⃣ Fair
 tags:
   - anime/series
 dateStarted: 2027-01-01

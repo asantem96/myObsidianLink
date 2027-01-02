@@ -56,7 +56,7 @@ airedTo: 2025-12-25
 watched: false
 lastWatched: ""
 your score:
-  - 3️⃣ Good
+  - 2️⃣ Fair
 tags:
   - mediaDB/anime/series
 dateStarted: 2025-09-12
